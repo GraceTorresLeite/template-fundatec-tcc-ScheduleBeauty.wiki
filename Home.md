@@ -1,1 +1,2 @@
-![Diagrama de Ishikawa](https://drive.google.com/drive/u/0/folders/1MDF4pJWwJnk7PiSZvfOT3DFcOzKsMnb4)Welcome to the template-fundatec-tcc-ScheduleBeauty wiki!
+
+![Diagrama de Ishikawa](https://drive.google.com/file/d/1F75KxsryE0ygNl7CkTRUb9ZNgDppw0-L/view?usp=sharing)
